@@ -157,3 +157,30 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+/* --- NEL FIX: robust page switching using data attributes (FR labels safe) --- */
+(function() {
+  try {
+    const navLinks = document.querySelectorAll("[data-nav-link]");
+    const pages = document.querySelectorAll("[data-page]");
+    if (!navLinks.length || !pages.length) return;
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", (e) => {
+        const target = (link.dataset.navLink || link.textContent || "").trim().toLowerCase();
+        pages.forEach((page) => {
+          const key = (page.dataset.page || "").trim().toLowerCase();
+          page.classList.toggle("active", key === target);
+        });
+        navLinks.forEach((l) => {
+          const k = (l.dataset.navLink || l.textContent || "").trim().toLowerCase();
+          l.classList.toggle("active", k === target);
+        });
+        window.scrollTo(0, 0);
+      });
+    });
+  } catch (err) {
+    console && console.warn && console.warn("Navigation fix failed:", err);
+  }
+})();
+/* --- end fix --- */

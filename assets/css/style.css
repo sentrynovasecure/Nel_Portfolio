@@ -308,7 +308,7 @@ main {
   transition: var(--transition-2);
 }
 
-.sidebar.active { max-height: 405px; }
+.sidebar.active { max-height: 600px; }
 
 .sidebar-info {
   position: relative;
@@ -318,11 +318,19 @@ main {
   gap: 15px;
 }
 
-.avatar-box {
-  background: var(--bg-gradient-onyx);
-  border-radius: 20px;
+/* Option 2 : Le Halo Cyber */
+.avatar-box img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%; /* Rond parfait */
+  
+  /* La bordure dorée */
+  /*border: 2px solid var(--orange-yellow-crayola);*/ 
 }
 
+  
 .info-content .name {
   color: var(--white-2);
   font-size: var(--fs-3);
@@ -501,7 +509,22 @@ main {
 
 .service { margin-bottom: 35px; }
 
-.service-title { margin-bottom: 20px; }
+.service-title {
+  position: relative;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.service-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 5px;
+  background: var(--text-gradient-yellow);
+  border-radius: 3px;
+}
 
 .service-list {
   display: grid;
@@ -765,6 +788,7 @@ main {
   align-items: center;
   gap: 15px;
   margin-bottom: 25px;
+  margin-top: 25px;
 }
 
 .timeline-list {
@@ -1221,6 +1245,7 @@ textarea.form-input::-webkit-resizer { display: none; }
  */
 
 @media (min-width: 450px) {
+  
 
   /**
    * client
@@ -1526,6 +1551,12 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .form-btn ion-icon { font-size: 18px; }
 
+}
+/* Fix photo mobile */
+@media (max-width: 580px) {
+  .avatar-box img {
+    width: 80px !important;
+  }
 }
 
 

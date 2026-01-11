@@ -1,65 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vCard - Personal Portfolio</title>
+    
+    <title>Nel Delhez — Portfolio</title>
 
-    <!--
-    - favicon
-  -->
-    <link
-      rel="shortcut icon"
-      href="./assets/images/logo.ico"
-      type="image/x-icon"
-    />
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon" />
 
-    <!--
-    - custom css link
-  -->
+    <!-- custom css -->
     <link rel="stylesheet" href="./assets/css/style.css" />
 
-    <!--
-    - google font link
-  -->
+    <!-- google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
   </head>
 
   <body>
-    <!--
-    - #MAIN
-  -->
-
     <main>
-      <!--
-      - #SIDEBAR
-    -->
-
+      <!-- SIDEBAR -->
       <aside class="sidebar" data-sidebar>
         <div class="sidebar-info">
           <figure class="avatar-box">
-            <img
-              src="./assets/images/my-avatar.png"
-              alt="Richard hanrick"
-              width="80"
-            />
+            <img src="./assets/images/moi.jpg" alt="Nel Delhez" width="80" />
           </figure>
 
           <div class="info-content">
-            <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
-
-            <p class="title">Web developer</p>
+            <h1 class="name" title="Nel Delhez">Nel</h1>
+            <p class="title">Cybersecurity Student</p>
           </div>
 
           <button class="info_more-btn" data-sidebar-btn>
-            <span>Show Contacts</span>
-
+            <span>Afficher les contacts</span>
             <ion-icon name="chevron-down"></ion-icon>
           </button>
         </div>
@@ -72,13 +47,9 @@
               <div class="icon-box">
                 <ion-icon name="mail-outline"></ion-icon>
               </div>
-
               <div class="contact-info">
                 <p class="contact-title">Email</p>
-
-                <a href="mailto:richard@example.com" class="contact-link"
-                  >richard@example.com</a
-                >
+                <a href="mailto:sentrynovasec@proton.me" class="contact-link">sentrynovasec@proton.me</a>
               </div>
             </li>
 
@@ -86,13 +57,9 @@
               <div class="icon-box">
                 <ion-icon name="phone-portrait-outline"></ion-icon>
               </div>
-
               <div class="contact-info">
                 <p class="contact-title">Phone</p>
-
-                <a href="tel:+12133522795" class="contact-link"
-                  >+1 (213) 352-2795</a
-                >
+                <a href="tel:+3249737xxxx" class="contact-link">+32 497 37 xx xx</a>
               </div>
             </li>
 
@@ -100,11 +67,9 @@
               <div class="icon-box">
                 <ion-icon name="calendar-outline"></ion-icon>
               </div>
-
               <div class="contact-info">
                 <p class="contact-title">Birthday</p>
-
-                <time datetime="1982-06-23">June 23, 1982</time>
+                <time datetime="1999-09">Septembre 1999</time>
               </div>
             </li>
 
@@ -112,11 +77,9 @@
               <div class="icon-box">
                 <ion-icon name="location-outline"></ion-icon>
               </div>
-
               <div class="contact-info">
                 <p class="contact-title">Location</p>
-
-                <address>Sacramento, California, USA</address>
+                <address>Liège, Belgium</address>
               </div>
             </li>
           </ul>
@@ -125,1124 +88,332 @@
 
           <ul class="social-list">
             <li class="social-item">
-              <a href="#" class="social-link">
-                <ion-icon name="logo-facebook"></ion-icon>
+              <a href="https://linkedin.com/in/neld" class="social-link" aria-label="LinkedIn">
+                <ion-icon name="logo-linkedin"></ion-icon>
               </a>
             </li>
-
             <li class="social-item">
-              <a href="#" class="social-link">
-                <ion-icon name="logo-twitter"></ion-icon>
-              </a>
-            </li>
-
-            <li class="social-item">
-              <a href="#" class="social-link">
-                <ion-icon name="logo-instagram"></ion-icon>
+              <a href="https://github.com/sentrynovasecure" class="social-link" aria-label="GitHub">
+                <ion-icon name="logo-github"></ion-icon>
               </a>
             </li>
           </ul>
         </div>
       </aside>
 
-      <!--
-      - #main-content
-    -->
-
+      <!-- MAIN CONTENT -->
       <div class="main-content">
-        <!--
-        - #NAVBAR
-      -->
-
+        <!-- NAVBAR -->
         <nav class="navbar">
           <ul class="navbar-list">
-            <li class="navbar-item">
-              <button class="navbar-link active" data-nav-link>About</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Resume</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Portfolio</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Blog</button>
-            </li>
-
-            <li class="navbar-item">
-              <button class="navbar-link" data-nav-link>Contact</button>
-            </li>
+            <li class="navbar-item"><button class="navbar-link active" data-nav-link="à propos">A propos</button></li>
+            <li class="navbar-item"><button class="navbar-link" data-nav-link="cv">Parcours</button></li>
+            <li class="navbar-item"><button class="navbar-link" data-nav-link="projets">Projets</button></li>
           </ul>
         </nav>
 
-        <!--
-        - #ABOUT
-      -->
-
-        <article class="about active" data-page="about">
+        <!-- ABOUT -->
+        <article class="about active" data-page="à propos">
           <header>
-            <h2 class="h2 article-title">About me</h2>
+            <h2 class="h2 article-title">A propos</h2>
           </header>
 
-          <section class="about-text">
-            <p>
-              I'm Creative Director and UI/UX Designer from Sydney, Australia,
-              working in web development and print media. I enjoy turning
-              complex problems into simple, beautiful and intuitive designs.
-            </p>
+<section class="about-text">
+    <p>
+      En dernière année de <strong>Bachelor Cybersécurité à HELMo Liège</strong> (certifié ENISA), je suis passionné par l'<strong>analyse des systèmes et l'offensive security</strong>. J'aime comprendre comment les systèmes fonctionnent vraiment pour mieux identifier leurs failles.
+    </p>
+    <p>
+      Mon truc ? <strong>La pratique avant tout.</strong> J'ai implémenté des algos crypto (AES/DES), développé des simulations de ransomware en labo, et monté des campagnes de phishing. Je construis, je déconstruis, j'apprends.
+    </p>
+    <p>
+      Entre CTF, reverse engineering et veille techno, je reste à l'affût des nouvelles techniques. Maintenant, je veux passer du lab au terrain et appliquer tout ça en <strong>environnement professionnel</strong>.
+    </p>
+  </section>
 
-            <p>
-              My job is to build your website so that it is functional and
-              user-friendly but at the same time attractive. Moreover, I add
-              personal touch to your product and make sure that is eye-catching
-              and easy to use. My aim is to bring across your message and
-              identity in the most creative way. I created web design for many
-              famous brand companies.
-            </p>
-          </section>
+  <section class="service">
+    <h3 class="h3 service-title">Mes domaines</h3>
+    <ul class="service-list">
 
-          <!--
-          - service
-        -->
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-dev.svg" alt="Pentest" width="40">
+        </div>
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Audit & Offensive Security</h4>
+          <p class="service-item-text">
+            Tests d'intrusion avec Metasploit, Nmap. Recherche de vulnérabilités Web/Infra et rédaction de rapports d'audit actionnables.
+          </p>
+        </div>
+      </li>
 
-          <section class="service">
-            <h3 class="h3 service-title">What i'm doing</h3>
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-app.svg" alt="Python" width="40">
+        </div>
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Dev d'outils Python</h4>
+          <p class="service-item-text">
+            Scripting avancé pour la sécu, implémentation d'algorithmes crypto (AES/DES) et automatisation de tâches.
+          </p>
+        </div>
+      </li>
 
-            <ul class="service-list">
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-design.svg
-                "
-                    alt="design icon"
-                    width="40"
-                  />
-                </div>
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-design.svg" alt="Systèmes" width="40">
+        </div>
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Systèmes & Réseaux</h4>
+          <p class="service-item-text">
+            Linux (Kali), Windows Server, analyse réseau (Wireshark, Syslog, SNMP) et durcissement systèmes.
+          </p>
+        </div>
+      </li>
 
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Web design</h4>
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-photo.svg" alt="CTF" width="40">
+        </div>
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">CTF & Veille Tech</h4>
+          <p class="service-item-text">
+            Challenges RootMe, TryHackMe, reverse engineering et veille constante sur les nouvelles menaces.
+          </p>
+        </div>
+      </li>
 
-                  <p class="service-item-text">
-                    The most modern and high-quality design made at a
-                    professional level.
-                  </p>
-                </div>
-              </li>
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-dev.svg" alt="Forensics" width="40">
+        </div>
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Forensics & Analysis</h4>
+          <p class="service-item-text">
+            Analyse de paquets réseau, investigation post-incident et collecte/analyse de preuves numériques.
+          </p>
+        </div>
+      </li>
 
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-dev.svg"
-                    alt="Web development icon"
-                    width="40"
-                  />
-                </div>
+      <li class="service-item">
+        <div class="service-icon-box">
+          <img src="./assets/images/icon-app.svg" alt="Data" width="40">
+        </div>
+        <div class="service-content-box">
+          <h4 class="h4 service-item-title">Data & Databases</h4>
+          <p class="service-item-text">
+            Gestion Oracle, MongoDB, analyse statistique (R) et sécurisation des bases de données.
+          </p>
+        </div>
+      </li>
 
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Web development</h4>
-
-                  <p class="service-item-text">
-                    High-quality development of sites at the professional level.
-                  </p>
-                </div>
-              </li>
-
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-app.svg"
-                    alt="mobile app icon"
-                    width="40"
-                  />
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Mobile apps</h4>
-
-                  <p class="service-item-text">
-                    Professional development of applications for iOS and
-                    Android.
-                  </p>
-                </div>
-              </li>
-
-              <li class="service-item">
-                <div class="service-icon-box">
-                  <img
-                    src="./assets/images/icon-photo.svg"
-                    alt="camera icon"
-                    width="40"
-                  />
-                </div>
-
-                <div class="service-content-box">
-                  <h4 class="h4 service-item-title">Photography</h4>
-
-                  <p class="service-item-text">
-                    I make high-quality photos of any category at a professional
-                    level.
-                  </p>
-                </div>
-              </li>
-            </ul>
-          </section>
-
-          <!--
-          - testimonials
-        -->
-
-          <section class="testimonials">
-            <h3 class="h3 testimonials-title">Testimonials</h3>
-
-            <ul class="testimonials-list has-scrollbar">
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-1.png"
-                      alt="Daniel lewis"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Daniel lewis
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      Richard was hired to create a corporate identity. We were
-                      very pleased with the work done. She has a lot of
-                      experience and is very concerned about the needs of
-                      client. Lorem ipsum dolor sit amet, ullamcous cididt
-                      consectetur adipiscing elit, seds do et eiusmod tempor
-                      incididunt ut laborels dolore magnarels alia.
-                    </p>
-                  </div>
-                </div>
-              </li>
-
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-2.png"
-                      alt="Jessica miller"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Jessica miller
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      Richard was hired to create a corporate identity. We were
-                      very pleased with the work done. She has a lot of
-                      experience and is very concerned about the needs of
-                      client. Lorem ipsum dolor sit amet, ullamcous cididt
-                      consectetur adipiscing elit, seds do et eiusmod tempor
-                      incididunt ut laborels dolore magnarels alia.
-                    </p>
-                  </div>
-                </div>
-              </li>
-
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-3.png"
-                      alt="Emily evans"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Emily evans
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      Richard was hired to create a corporate identity. We were
-                      very pleased with the work done. She has a lot of
-                      experience and is very concerned about the needs of
-                      client. Lorem ipsum dolor sit amet, ullamcous cididt
-                      consectetur adipiscing elit, seds do et eiusmod tempor
-                      incididunt ut laborels dolore magnarels alia.
-                    </p>
-                  </div>
-                </div>
-              </li>
-
-              <li class="testimonials-item">
-                <div class="content-card" data-testimonials-item>
-                  <figure class="testimonials-avatar-box">
-                    <img
-                      src="./assets/images/avatar-4.png"
-                      alt="Henry william"
-                      width="60"
-                      data-testimonials-avatar
-                    />
-                  </figure>
-
-                  <h4
-                    class="h4 testimonials-item-title"
-                    data-testimonials-title
-                  >
-                    Henry william
-                  </h4>
-
-                  <div class="testimonials-text" data-testimonials-text>
-                    <p>
-                      Richard was hired to create a corporate identity. We were
-                      very pleased with the work done. She has a lot of
-                      experience and is very concerned about the needs of
-                      client. Lorem ipsum dolor sit amet, ullamcous cididt
-                      consectetur adipiscing elit, seds do et eiusmod tempor
-                      incididunt ut laborels dolore magnarels alia.
-                    </p>
-                  </div>
-                </div>
-              </li>
-            </ul>
-          </section>
-
-          <!--
-          - testimonials modal
-        -->
-
-          <div class="modal-container" data-modal-container>
-            <div class="overlay" data-overlay></div>
-
-            <section class="testimonials-modal">
-              <button class="modal-close-btn" data-modal-close-btn>
-                <ion-icon name="close-outline"></ion-icon>
-              </button>
-
-              <div class="modal-img-wrapper">
-                <figure class="modal-avatar-box">
-                  <img
-                    src="./assets/images/avatar-1.png"
-                    alt="Daniel lewis"
-                    width="80"
-                    data-modal-img
-                  />
-                </figure>
-
-                <img src="./assets/images/icon-quote.svg" alt="quote icon" />
-              </div>
-
-              <div class="modal-content">
-                <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-                <time datetime="2021-06-14">14 June, 2021</time>
-
-                <div data-modal-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were
-                    very pleased with the work done. She has a lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum
-                    dolor sit amet, ullamcous cididt consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels
-                    dolore magnarels alia.
-                  </p>
-                </div>
-              </div>
-            </section>
-          </div>
-
-          <!--
-          - clients
-        -->
-
-          <section class="clients">
-            <h3 class="h3 clients-title">Clients</h3>
-
-            <ul class="clients-list has-scrollbar">
-              <li class="clients-item">
-                <a href="#">
-                  <img
-                    src="./assets/images/logo-1-color.png"
-                    alt="client logo"
-                  />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img
-                    src="./assets/images/logo-2-color.png"
-                    alt="client logo"
-                  />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img
-                    src="./assets/images/logo-3-color.png"
-                    alt="client logo"
-                  />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img
-                    src="./assets/images/logo-4-color.png"
-                    alt="client logo"
-                  />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img
-                    src="./assets/images/logo-5-color.png"
-                    alt="client logo"
-                  />
-                </a>
-              </li>
-
-              <li class="clients-item">
-                <a href="#">
-                  <img
-                    src="./assets/images/logo-6-color.png"
-                    alt="client logo"
-                  />
-                </a>
-              </li>
-            </ul>
-          </section>
+    </ul>
+  </section>
         </article>
 
-        <!--
-        - #RESUME
-      -->
-
-        <article class="resume" data-page="resume">
+        <!-- RESUME -->
+        <article class="resume" data-page="cv">
           <header>
-            <h2 class="h2 article-title">Resume</h2>
+            <h2 class="h2 article-title">Parcours</h2>
           </header>
 
           <section class="timeline">
             <div class="title-wrapper">
-              <div class="icon-box">
-                <ion-icon name="book-outline"></ion-icon>
-              </div>
-
+              <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
               <h3 class="h3">Education</h3>
             </div>
-
             <ol class="timeline-list">
               <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  University school of the arts
-                </h4>
-
-                <span>2007 — 2008</span>
-
-                <p class="timeline-text">
-                  Nemo enims ipsam voluptatem, blanditiis praesentium voluptum
-                  delenit atque corrupti, quos dolores et quas molestias
-                  exceptur.
-                </p>
+                <h4 class="h4 timeline-item-title">Bachelier en Cybersécurité — HELMo Liège</h4>
+                <span>2022 — aujourd’hui</span>
+                <p class="timeline-text">Cryptographie, sécurité des systèmes & réseaux, pentest, projets Python.</p>
               </li>
-
               <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">New york academy of art</h4>
-
-                <span>2006 — 2007</span>
-
-                <p class="timeline-text">
-                  Ratione voluptatem sequi nesciunt, facere quisquams facere
-                  menda ossimus, omnis voluptas assumenda est omnis..
-                </p>
+                <h4 class="h4 timeline-item-title">Bachelier Coaching Sportif — HEPL Liège</h4>
+                <span>2019 — 2021</span>
+                <p class="timeline-text">Planification d’entraînements, suivi clientèle, pédagogie.</p>
               </li>
-
               <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">
-                  High school of art and design
-                </h4>
-
-                <span>2002 — 2004</span>
-
-                <p class="timeline-text">
-                  Duis aute irure dolor in reprehenderit in voluptate, quila
-                  voluptas mag odit aut fugit, sed consequuntur magni dolores
-                  eos.
-                </p>
+                <h4 class="h4 timeline-item-title">CESS & Gestion — Comptabilité — IPES Huy</h4>
+                <span>2019</span>
+                <p class="timeline-text">Bases de comptabilité, rigueur et organisation.</p>
               </li>
             </ol>
           </section>
 
           <section class="timeline">
             <div class="title-wrapper">
-              <div class="icon-box">
-                <ion-icon name="book-outline"></ion-icon>
-              </div>
-
+              <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
               <h3 class="h3">Experience</h3>
             </div>
-
             <ol class="timeline-list">
               <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">Creative director</h4>
-
-                <span>2015 — Present</span>
-
-                <p class="timeline-text">
-                  Nemo enim ipsam voluptatem blanditiis praesentium voluptum
-                  delenit atque corrupti, quos dolores et qvuas molestias
-                  exceptur.
-                </p>
+                <h4 class="h4 timeline-item-title">Cyber Security Challenge Belgium (CSCBE)</h4>
+                <span>2025</span>
+                <p class="timeline-text">CTF Finaliste 2025</p>
               </li>
-
               <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">Art director</h4>
-
-                <span>2013 — 2015</span>
-
-                <p class="timeline-text">
-                  Nemo enims ipsam voluptatem, blanditiis praesentium voluptum
-                  delenit atque corrupti, quos dolores et quas molestias
-                  exceptur.
-                </p>
+                <h4 class="h4 timeline-item-title">Stagiaire Coach Sportif — Lifestyle Fitness Huy</h4>
+                <span>2021</span>
+                <p class="timeline-text">Gestion clientèle, planification d’entraînements personnalisés.</p>
               </li>
-
               <li class="timeline-item">
-                <h4 class="h4 timeline-item-title">Web designer</h4>
-
-                <span>2010 — 2013</span>
-
-                <p class="timeline-text">
-                  Nemo enims ipsam voluptatem, blanditiis praesentium voluptum
-                  delenit atque corrupti, quos dolores et quas molestias
-                  exceptur.
-                </p>
+                <h4 class="h4 timeline-item-title">Stagiaire en gestion — Hall Omnisport d’Amay</h4>
+                <span>2020</span>
+                <p class="timeline-text">Coordination d’évènements, maintenance des installations.</p>
+              </li>
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Stagiaire comptabilité — Fiduciaire Optimum Nandrin</h4>
+                <span>2019</span>
+                <p class="timeline-text">Préparation de bilans, traitement des déclarations fiscales.</p>
+              </li>
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Employé étudiant — EMD (Terrassement)</h4>
+                <span>2018</span>
+                <p class="timeline-text">Opérations de terrassement, aide à la gestion de projet.</p>
+              </li>
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Employé étudiant — EMD (Électricité)</h4>
+                <span>2017</span>
+                <p class="timeline-text">Installation & maintenance électrique, suivi des normes de sécurité.</p>
               </li>
             </ol>
           </section>
 
           <section class="skill">
-            <h3 class="h3 skills-title">My skills</h3>
-
+            <h3 class="h3 skills-title">Mes compétences</h3>
             <ul class="skills-list content-card">
               <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">Web design</h5>
-                  <data value="80">80%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 80%"></div>
-                </div>
+                <div class="title-wrapper"><h5 class="h5">Python (scripts sécu)</h5><data value="75">75%</data></div>
+                <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 75%"></div></div>
               </li>
-
               <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">Graphic design</h5>
-                  <data value="70">70%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 70%"></div>
-                </div>
+                <div class="title-wrapper"><h5 class="h5">Linux & Réseaux</h5><data value="70">70%</data></div>
+                <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 70%"></div></div>
               </li>
-
               <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">Branding</h5>
-                  <data value="90">90%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 90%"></div>
-                </div>
+                <div class="title-wrapper"><h5 class="h5">Web (HTML/CSS/JS)</h5><data value="65">65%</data></div>
+                <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 65%"></div></div>
               </li>
-
               <li class="skills-item">
-                <div class="title-wrapper">
-                  <h5 class="h5">WordPress</h5>
-                  <data value="50">50%</data>
-                </div>
-
-                <div class="skill-progress-bg">
-                  <div class="skill-progress-fill" style="width: 50%"></div>
-                </div>
+                <div class="title-wrapper"><h5 class="h5">Pentest Web</h5><data value="60">60%</data></div>
+                <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 60%"></div></div>
+              </li>
+              <li class="skills-item">
+                <div class="title-wrapper"><h5 class="h5">Crypto appliquée (DES/AES)</h5><data value="55">55%</data></div>
+                <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 55%"></div></div>
               </li>
             </ul>
           </section>
-        </article>
 
-        <!--
-        - #PORTFOLIO
-      -->
-
-        <article class="portfolio" data-page="portfolio">
-          <header>
-            <h2 class="h2 article-title">Portfolio</h2>
-          </header>
-
-          <section class="projects">
-            <ul class="filter-list">
-              <li class="filter-item">
-                <button class="active" data-filter-btn>All</button>
-              </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>Web design</button>
-              </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>Applications</button>
-              </li>
-
-              <li class="filter-item">
-                <button data-filter-btn>Web development</button>
-              </li>
-            </ul>
-
-            <div class="filter-select-box">
-              <button class="filter-select" data-select>
-                <div class="select-value" data-selecct-value>
-                  Select category
-                </div>
-
-                <div class="select-icon">
-                  <ion-icon name="chevron-down"></ion-icon>
-                </div>
-              </button>
-
-              <ul class="select-list">
-                <li class="select-item">
-                  <button data-select-item>All</button>
-                </li>
-
-                <li class="select-item">
-                  <button data-select-item>Web design</button>
-                </li>
-
-                <li class="select-item">
-                  <button data-select-item>Applications</button>
-                </li>
-
-                <li class="select-item">
-                  <button data-select-item>Web development</button>
-                </li>
-              </ul>
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box"><ion-icon name="ribbon-outline"></ion-icon></div>
+              <h3 class="h3">Certifications</h3>
             </div>
-
-            <ul class="project-list">
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web development"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-1.jpg"
-                      alt="finance"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Finance</h3>
-
-                  <p class="project-category">Web development</p>
-                </a>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Certification d'aptitude fédéral — SPF Intérieur</h4>
+                <span>2022</span>
               </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web development"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-2.png"
-                      alt="orizon"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Orizon</h3>
-
-                  <p class="project-category">Web development</p>
-                </a>
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Attestations Technofutur TIC — HTML5, CSS3, JavaScript</h4>
+                <span>2022</span>
               </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web design"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-3.jpg"
-                      alt="fundo"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Fundo</h3>
-
-                  <p class="project-category">Web design</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="applications"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-4.png"
-                      alt="brawlhalla"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Brawlhalla</h3>
-
-                  <p class="project-category">Applications</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web design"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-5.png"
-                      alt="dsm."
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">DSM.</h3>
-
-                  <p class="project-category">Web design</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web design"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-6.png"
-                      alt="metaspark"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">MetaSpark</h3>
-
-                  <p class="project-category">Web design</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web development"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-7.png"
-                      alt="summary"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Summary</h3>
-
-                  <p class="project-category">Web development</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="applications"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-8.jpg"
-                      alt="task manager"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Task Manager</h3>
-
-                  <p class="project-category">Applications</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="web development"
-              >
-                <a href="#">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="./assets/images/project-9.png"
-                      alt="arrival"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Arrival</h3>
-
-                  <p class="project-category">Web development</p>
-                </a>
-              </li>
-            </ul>
+            </ol>
           </section>
         </article>
 
-        <!--
-        - #BLOG
-      -->
+        <!-- PORTFOLIO -->
+        <article class="portfolio" data-page="projets">
+          <header><h2 class="h2 article-title">Projets</h2></header>
+          <section class="projects">
 
-        <article class="blog" data-page="blog">
-          <header>
-            <h2 class="h2 article-title">Blog</h2>
-          </header>
+<ul class="project-list">
+  
+  <li class="project-item active" data-filter-item data-category="python">
+    <a href="https://github.com/sentrynovasecure" target="_blank"> <figure class="project-img">
+        <div class="project-item-icon-box"><ion-icon name="logo-python"></ion-icon></div>
+        <img src="./assets/images/aes.png" alt="Cryptographie AES" loading="lazy" />
+      </figure>
+      <h3 class="project-title">Implémentation AES (Algorithme)</h3>
+      <p class="project-category">Dev & Crypto (OFB, CBC)</p>
+    </a>
+  </li>
 
-          <section class="blog-posts">
-            <ul class="blog-posts-list">
-              <li class="blog-post-item">
-                <a href="#">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-1.jpg"
-                      alt="Design conferences in 2022"
-                      loading="lazy"
-                    />
-                  </figure>
+  <li class="project-item active" data-filter-item data-category="python">
+    <a href="https://github.com/sentrynovasecure" target="_blank">
+      <figure class="project-img">
+        <div class="project-item-icon-box"><ion-icon name="logo-python"></ion-icon></div>
+        <img src="./assets/images/des.png" alt="Cryptographie DES" loading="lazy" />
+      </figure>
+      <h3 class="project-title">Implémentation DES</h3>
+      <p class="project-category">Python & Analyse (ECB/CBC/OFB)</p>
+    </a>
+  </li>
 
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Design</p>
+  <li class="project-item active" data-filter-item data-category="web">
+    <a href="https://github.com/sentrynovasecure" target="_blank">
+      <figure class="project-img">
+        <div class="project-item-icon-box"><ion-icon name="lock-closed-outline"></ion-icon></div>
+        <img src="./assets/images/ransomware.png" alt="Malware Analysis" loading="lazy" />
+      </figure>
+      <h3 class="project-title">Ransomware Simulation (PoC)</h3>
+      <p class="project-category">Malware Analysis & Éducation</p>
+    </a>
+  </li>
 
-                      <span class="dot"></span>
+  <li class="project-item active" data-filter-item data-category="Cybersecu">
+    <a href="https://github.com/sentrynovasecure" target="_blank">
+      <figure class="project-img">
+        <div class="project-item-icon-box"><ion-icon name="hardware-chip-outline"></ion-icon></div>
+        <img src="./assets/images/rp2040.png" alt="Hardware Hacking" loading="lazy" />
+      </figure>
+      <h3 class="project-title">BadUSB / Rubber Ducky light</h3>
+      <p class="project-category">Hardware Security (RP2040)</p>
+    </a>
+  </li>
 
-                      <time datetime="2022-02-23">Fab 23, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">
-                      Design conferences in 2022
-                    </h3>
-
-                    <p class="blog-text">
-                      Veritatis et quasi architecto beatae vitae dicta sunt,
-                      explicabo.
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-              <li class="blog-post-item">
-                <a href="#">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-2.jpg"
-                      alt="Best fonts every designer"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Design</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">Fab 23, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">
-                      Best fonts every designer
-                    </h3>
-
-                    <p class="blog-text">
-                      Sed ut perspiciatis, nam libero tempore, cum soluta nobis
-                      est eligendi.
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-              <li class="blog-post-item">
-                <a href="#">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-3.jpg"
-                      alt="Design digest #80"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Design</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">Fab 23, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                    <p class="blog-text">
-                      Excepteur sint occaecat cupidatat no proident, quis
-                      nostrum exercitationem ullam corporis suscipit.
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-              <li class="blog-post-item">
-                <a href="#">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-4.jpg"
-                      alt="UI interactions of the week"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Design</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">Fab 23, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">
-                      UI interactions of the week
-                    </h3>
-
-                    <p class="blog-text">
-                      Enim ad minim veniam, consectetur adipiscing elit, quis
-                      nostrud exercitation ullamco laboris nisi.
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-              <li class="blog-post-item">
-                <a href="#">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-5.jpg"
-                      alt="The forgotten art of spacing"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Design</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">Fab 23, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">
-                      The forgotten art of spacing
-                    </h3>
-
-                    <p class="blog-text">
-                      Maxime placeat, sed do eiusmod tempor incididunt ut labore
-                      et dolore magna aliqua.
-                    </p>
-                  </div>
-                </a>
-              </li>
-
-              <li class="blog-post-item">
-                <a href="#">
-                  <figure class="blog-banner-box">
-                    <img
-                      src="./assets/images/blog-6.jpg"
-                      alt="Design digest #79"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <div class="blog-content">
-                    <div class="blog-meta">
-                      <p class="blog-category">Design</p>
-
-                      <span class="dot"></span>
-
-                      <time datetime="2022-02-23">Fab 23, 2022</time>
-                    </div>
-
-                    <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                    <p class="blog-text">
-                      Optio cumque nihil impedit uo minus quod maxime placeat,
-                      velit esse cillum.
-                    </p>
-                  </div>
-                </a>
-              </li>
-            </ul>
+</ul>
           </section>
         </article>
 
-        <!--
-        - #CONTACT
-      -->
 
-        <article class="contact" data-page="contact">
-          <header>
-            <h2 class="h2 article-title">Contact</h2>
-          </header>
-
-          <section class="mapbox" data-mapbox>
-            <figure>
-              <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-                width="400"
-                height="300"
-                loading="lazy"
-              ></iframe>
-            </figure>
-          </section>
-
-          <section class="contact-form">
-            <h3 class="h3 form-title">Contact Form</h3>
-
-            <form action="#" class="form" data-form>
-              <div class="input-wrapper">
-                <input
-                  type="text"
-                  name="fullname"
-                  class="form-input"
-                  placeholder="Full name"
-                  required
-                  data-form-input
-                />
-
-                <input
-                  type="email"
-                  name="email"
-                  class="form-input"
-                  placeholder="Email address"
-                  required
-                  data-form-input
-                />
-              </div>
-
-              <textarea
-                name="message"
-                class="form-input"
-                placeholder="Your Message"
-                required
-                data-form-input
-              ></textarea>
-
-              <button class="form-btn" type="submit" disabled data-form-btn>
-                <ion-icon name="paper-plane"></ion-icon>
-                <span>Send Message</span>
-              </button>
-            </form>
-          </section>
-        </article>
       </div>
     </main>
 
-    <!--
-    - custom js link
-  -->
-    <script src="./assets/js/script.js"></script>
+    <!-- custom js -->
+    <script defer src="./assets/js/script.js"></script>
 
-    <!--
-    - ionicon link
-  -->
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
-  </body>
+    <!-- ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  
+<!-- Fallback nav script (works even if external JS fails) -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  try {
+    const navLinks = document.querySelectorAll('[data-nav-link]');
+    const pages = document.querySelectorAll('[data-page]');
+    if (!navLinks.length || !pages.length) return;
+    navLinks.forEach((link) => {
+      link.addEventListener('click', function() {
+        const target = (this.dataset.navLink || this.textContent).trim().toLowerCase();
+        pages.forEach((p, idx) => {
+          const key = (p.dataset.page || '').trim().toLowerCase();
+          p.classList.toggle('active', key === target);
+        });
+        navLinks.forEach((l) => {
+          const k = (l.dataset.navLink || l.textContent).trim().toLowerCase();
+          l.classList.toggle('active', k === target);
+        });
+        window.scrollTo(0,0);
+      });
+    });
+  } catch (e) {
+    console && console.error && console.error('Fallback nav error', e);
+  }
+});
+</script>
+
+</body>
 </html>
